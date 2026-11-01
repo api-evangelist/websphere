@@ -1,4 +1,4 @@
-# IBM WebSphere (websphere)
+# IBM WebSphere
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,274 +66,317 @@
 
 IBM WebSphere is a family of enterprise software products that provide middleware and application server capabilities for building, deploying, and managing enterprise applications.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/websphere/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/websphere/refs/heads/main/apis.yml)
-
-## Scope
-
-- **Type:** Index
-
-## Tags
-
-- Application Server
-- Cloud Native
-- Enterprise Java
-- J2EE
-- Microservices
-- Middleware
-
-## Timestamps
-
-- **Created:** 2024-01-15
-- **Modified:** 2026-05-19
-
-## APIs
-
-### WebSphere Application Server Admin API
-
-REST API for administrative operations on WebSphere Application Server including deployment, configuration, and monitoring. Starting with version 9.0.0.1, Swagger documentation can be discovered and exposed for deployed RESTful endpoints.
-
-- **Human URL:** [https://www.ibm.com/docs/en/was](https://www.ibm.com/docs/en/was)
-- **Base URL:** `https://localhost:9443/ibm/api`
-
-#### Tags
-
-- Administration
-- Configuration
-- Deployment
-- Monitoring
-
-#### Properties
-
-- [Documentation](https://www.ibm.com/docs/en/was/9.0.5?topic=overview-administrative-rest-api)
-- [OpenAPI](https://www.ibm.com/docs/en/was/9.0.5?topic=api-openapi-specification) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [OpenAPI](openapi/websphere-admin-rest-api.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/websphere-admin-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-admin-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Authentication](https://www.ibm.com/docs/en/was/9.0.5?topic=api-authentication-authorization)
-- [Getting Started](https://www.ibm.com/docs/en/was-nd/9.0.5?topic=specifications-discovering-rest-api-documentation)
-- [API Reference](https://www.ibm.com/docs/en/was/9.0.5?topic=javadoc-apis-application-programming-interfaces)
-- [JSON Schema](json-schema/application.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/server.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/cluster.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-
-### WebSphere Liberty Admin REST API
-
-RESTful administrative API for WebSphere Liberty servers, providing configuration and runtime management capabilities. The Admin REST Connector enables secure remote access through HTTPS calls or Java clients.
-
-- **Human URL:** [https://www.ibm.com/docs/en/was-liberty](https://www.ibm.com/docs/en/was-liberty)
-- **Base URL:** `https://localhost:9443/ibm/api`
-
-#### Tags
-
-- Administration
-- Configuration
-- Liberty
-- REST API
-
-#### Properties
-
-- [Documentation](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-admin-rest-api)
-- [OpenAPI](openapi/websphere-liberty-admin-rest-api.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/websphere-liberty-admin-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-liberty-admin-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Getting Started](https://www.ibm.com/docs/en/was-liberty/base?topic=api-getting-started)
-- [API Reference](https://openliberty.io/docs/latest/reference/feature/restConnector-2.0.html)
-- [Documentation](https://www.ibm.com/docs/en/was-liberty/base?topic=center-setting-up-admin)
-- [JSON Schema](json-schema/application.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/server.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-
-### WebSphere Liberty REST Connector API
-
-Secure REST-based JMX connector for remote administration of Liberty servers. Provides file transfer and JMX MBean access through HTTPS endpoints, requiring TLS for confidential communication.
-
-- **Human URL:** [https://openliberty.io/docs/latest/reference/feature/restConnector-2.0.html](https://openliberty.io/docs/latest/reference/feature/restConnector-2.0.html)
-- **Base URL:** `https://localhost:9443/IBMJMXConnectorREST/api`
-
-#### Tags
-
-- JMX
-- Liberty
-- Remote Administration
-- REST Connector
-
-#### Properties
-
-- [Documentation](https://openliberty.io/docs/latest/reference/feature/restConnector-2.0.html)
-- [OpenAPI](openapi/websphere-liberty-rest-connector-api.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/websphere-liberty-rest-connector-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-liberty-rest-connector-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [API Reference](https://openliberty.io/docs/latest/reference/api/open-liberty-apis.html)
-- [Documentation](https://openliberty.io/docs/latest/configuring-jmx-connection.html)
-- [Documentation](https://www.ibm.com/docs/en/was-liberty/core?topic=features-admin-rest-connector-20)
-- [JSON-LD](json-ld/context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-
-### WebSphere MQ REST API
-
-REST API for IBM MQ messaging operations including sending and receiving messages, queue management, and monitoring. Supports both administration and messaging endpoints for point-to-point and publish-subscribe patterns.
-
-- **Human URL:** [https://www.ibm.com/docs/en/ibm-mq](https://www.ibm.com/docs/en/ibm-mq)
-- **Base URL:** `https://localhost:9443/ibmmq/rest/v2`
-
-#### Tags
-
-- Integration
-- Messaging
-- Publish Subscribe
-- Queue Management
-
-#### Properties
-
-- [Documentation](https://www.ibm.com/docs/en/ibm-mq/9.3?topic=api-rest-introduction)
-- [OpenAPI](openapi/websphere-mq-rest-api.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/websphere-mq-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-mq-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [API Reference](https://www.ibm.com/docs/en/ibm-mq/9.3?topic=api-rest-reference)
-- [Authentication](https://www.ibm.com/docs/en/ibm-mq/9.3?topic=api-rest-authentication)
-- [Getting Started](https://developer.ibm.com/tutorials/mq-develop-mq-rest-api/)
-- [Documentation](https://www.ibm.com/docs/en/ibm-mq/9.3?topic=mq-messaging-using-rest-api)
-- [JSON Schema](json-schema/message-queue.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-
-### WebSphere Application Server JMX API
-
-Java Management Extensions (JMX) API for programmatic management and monitoring of WebSphere Application Server. Provides MBean access for server configuration, performance monitoring, and resource management.
-
-- **Human URL:** [https://www.ibm.com/docs/en/was](https://www.ibm.com/docs/en/was)
-- **Base URL:** `service:jmx:rmi:///jndi/rmi://localhost:2809/jmxrmi`
-
-#### Tags
-
-- JMX
-- Management
-- MBeans
-- Monitoring
-
-#### Properties
-
-- [Documentation](https://www.ibm.com/docs/en/was/9.0.5?topic=api-using-jmx)
-- [API Reference](https://www.ibm.com/docs/en/was/9.0.5?topic=reference-javadoc)
-- [Documentation](https://www.ibm.com/docs/en/was/9.0.5?topic=api-jmx-examples)
-- [JSON Schema](json-schema/server.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Postman Collection](collections/open-liberty-apis.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/open-liberty-apis.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/websphere-admin-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-admin-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/websphere-automation-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-automation-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/websphere-liberty-admin-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-liberty-admin-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/websphere-liberty-collective-controller-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-liberty-collective-controller-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/websphere-liberty-rest-connector-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-liberty-rest-connector-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/websphere-mq-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-mq-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### WebSphere Liberty Collective Controller REST API
-
-API for managing Liberty collective environments, including member management, scaling, and centralized administration. Supports subscription-based notifications for API changes across collective members.
-
-- **Human URL:** [https://www.ibm.com/docs/en/was-liberty](https://www.ibm.com/docs/en/was-liberty)
-- **Base URL:** `https://localhost:9443/ibm/api/collective`
-
-#### Tags
-
-- Clustering
-- Collective
-- Liberty
-- Management
-
-#### Properties
-
-- [Documentation](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-collective-rest-api)
-- [OpenAPI](openapi/websphere-liberty-collective-controller-rest-api.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/websphere-liberty-collective-controller-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-liberty-collective-controller-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [API Reference](https://www.ibm.com/docs/en/was-liberty/base?topic=api-collective-reference)
-- [Documentation](https://www.ibm.com/docs/en/was-liberty/base?topic=deploying-applications-in-liberty)
-- [JSON Schema](json-schema/cluster.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/server.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-
-### WebSphere Automation REST API
-
-API for WebSphere Automation capabilities including vulnerability management, automated patching, and health monitoring. Accessible through the Swagger UI on OpenShift Container Platform deployments.
-
-- **Human URL:** [https://www.ibm.com/docs/en/ws-automation](https://www.ibm.com/docs/en/ws-automation)
-- **Base URL:** `https://automation-api.example.com/v1`
-
-#### Tags
-
-- Automation
-- Health Monitoring
-- Patching
-- Vulnerability Management
-
-#### Properties
-
-- [Documentation](https://www.ibm.com/docs/en/ws-automation?topic=apis)
-- [OpenAPI](openapi/websphere-automation-rest-api.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/websphere-automation-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/websphere-automation-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [API Reference](https://www.ibm.com/docs/en/ws-automation?topic=reference-rest-api)
-- [Documentation](https://www.ibm.com/docs/en/ws-automation?topic=viewing-rest-api)
-- [JSON Schema](json-schema/server.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-
-### Open Liberty APIs
-
-Open Liberty provides application programming interfaces that extend and complement Jakarta EE and MicroProfile APIs. Includes APIs for security, admin connectors, batch processing, messaging, and more.
-
-- **Human URL:** [https://openliberty.io/docs/latest/reference/api/open-liberty-apis.html](https://openliberty.io/docs/latest/reference/api/open-liberty-apis.html)
-- **Base URL:** `https://localhost:9443/ibm/api`
-
-#### Tags
-
-- Cloud Native
-- Jakarta EE
-- MicroProfile
-- Open Liberty
-
-#### Properties
-
-- [Documentation](https://openliberty.io/docs/latest/reference/api/open-liberty-apis.html)
-- [OpenAPI](openapi/open-liberty-apis.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/open-liberty-apis.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/open-liberty-apis.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [API Reference](https://openliberty.io/docs/latest/documentation-openapi.html)
-- [Getting Started](https://openliberty.io/guides/rest-intro.html)
-- [Documentation](https://openliberty.io/docs/latest/microprofile.html)
-- [Blog](https://openliberty.io/blog/)
-- [JSON Schema](json-schema/application.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/server.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-
-## Common Properties
-
-- [Arazzo Workflows](arazzo/) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
-- [Portal](https://developer.ibm.com/wasdev/)
-- [Support](https://www.ibm.com/mysupport)
+**Areas:** Application Server · Cloud-Native · Enterprise Java · J2EE · Microservices · Middleware
+
+## IBM WebSphere on APIs.io
+
+Everything profiled for IBM WebSphere is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/websphere/](https://apis.io/providers/websphere/)** — or go straight to one of the APIs or properties below.
+
+### APIs (35)
+
+- [WebSphere Application Server JMX API](https://apis.io/apis/websphere/websphere-jmx-api/) — Java Management Extensions (JMX) API for programmatic management and monitoring of WebSphere Application Server. Provides MBean access for server…
+- [IBM WebSphere Applications API](https://apis.io/apis/websphere/websphere-applications-api/) — Application deployment and lifecycle management
+- [IBM WebSphere Authentication API](https://apis.io/apis/websphere/websphere-authentication-api/) — Authentication and authorization
+- [IBM WebSphere Batch API](https://apis.io/apis/websphere/websphere-batch-api/) — Jakarta Batch job management
+- [IBM WebSphere Channels API](https://apis.io/apis/websphere/websphere-channels-api/) — Channel administration
+- [IBM WebSphere Clusters API](https://apis.io/apis/websphere/websphere-clusters-api/) — Cluster management operations
+- [IBM WebSphere Compliance API](https://apis.io/apis/websphere/websphere-compliance-api/) — Compliance and configuration drift detection
+- [IBM WebSphere Config API](https://apis.io/apis/websphere/websphere-config-api/) — Server configuration API
+- [IBM WebSphere Configuration API](https://apis.io/apis/websphere/websphere-configuration-api/) — Server configuration management
+- [IBM WebSphere Controller API](https://apis.io/apis/websphere/websphere-controller-api/) — Collective controller operations
+- [IBM WebSphere Features API](https://apis.io/apis/websphere/websphere-features-api/) — Liberty feature management
+- [IBM WebSphere File Transfer API](https://apis.io/apis/websphere/websphere-file-transfer-api/) — File upload and download operations
+- [IBM WebSphere Fixes API](https://apis.io/apis/websphere/websphere-fixes-api/) — Fix management and automated patching
+- [IBM WebSphere Health API](https://apis.io/apis/websphere/websphere-health-api/) — MicroProfile Health Check API
+- [IBM WebSphere Hosts API](https://apis.io/apis/websphere/websphere-hosts-api/) — Host management
+- [IBM WebSphere Logging API](https://apis.io/apis/websphere/websphere-logging-api/) — Log access and configuration
+- [IBM WebSphere MBeans API](https://apis.io/apis/websphere/websphere-mbeans-api/) — JMX MBean operations and attribute access
+- [IBM WebSphere Members API](https://apis.io/apis/websphere/websphere-members-api/) — Collective member management
+- [IBM WebSphere Messages API](https://apis.io/apis/websphere/websphere-messages-api/) — Message operations - send and receive
+- [IBM WebSphere Metrics API](https://apis.io/apis/websphere/websphere-metrics-api/) — MicroProfile Metrics API
+- [IBM WebSphere Monitoring API](https://apis.io/apis/websphere/websphere-monitoring-api/) — Performance monitoring and health checks
+- [IBM WebSphere Nodes API](https://apis.io/apis/websphere/websphere-nodes-api/) — Node management operations
+- [IBM WebSphere Notifications API](https://apis.io/apis/websphere/websphere-notifications-api/) — Alert and notification management
+- [IBM WebSphere Queue Manager API](https://apis.io/apis/websphere/websphere-queue-manager-api/) — Queue manager administration
+- [IBM WebSphere Queues API](https://apis.io/apis/websphere/websphere-queues-api/) — Queue administration and management
+- [IBM WebSphere Repositories API](https://apis.io/apis/websphere/websphere-repositories-api/) — Shared configuration repository management
+- [IBM WebSphere Resources API](https://apis.io/apis/websphere/websphere-resources-api/) — Resource management including data sources and JMS
+- [IBM WebSphere Scaling API](https://apis.io/apis/websphere/websphere-scaling-api/) — Scaling policy and auto-scaling management
+- [IBM WebSphere Security API](https://apis.io/apis/websphere/websphere-security-api/) — Security configuration and management
+- [IBM WebSphere Server API](https://apis.io/apis/websphere/websphere-server-api/) — Server runtime management
+- [IBM WebSphere Servers API](https://apis.io/apis/websphere/websphere-servers-api/) — Server configuration and management
+- [IBM WebSphere Subscriptions API](https://apis.io/apis/websphere/websphere-subscriptions-api/) — Subscription management
+- [IBM WebSphere Topics API](https://apis.io/apis/websphere/websphere-topics-api/) — Topic administration for publish/subscribe
+- [IBM WebSphere Vulnerabilities API](https://apis.io/apis/websphere/websphere-vulnerabilities-api/) — Security vulnerability tracking and remediation
+- [IBM WebSphere Open API](https://apis.io/apis/websphere/websphere-open-api-api/) — MicroProfile OpenAPI documentation endpoints
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Arazzo workflows (9)
+
+Multi-step workflows that chain operations into a business task.
+
+- [WebSphere Deploy and Start Application](https://apis.io/arazzos/websphere/websphere-application-deploy-workflow/)
+- [WebSphere Cluster Controlled Restart](https://apis.io/arazzos/websphere/websphere-cluster-restart-workflow/)
+- [Liberty Collective Member Recovery](https://apis.io/arazzos/websphere/websphere-collective-member-recovery-workflow/)
+- [WebSphere Data Source Connectivity Check](https://apis.io/arazzos/websphere/websphere-datasource-connectivity-check-workflow/)
+- [Liberty Application Restart with Diagnostics](https://apis.io/arazzos/websphere/websphere-liberty-app-restart-diagnostic-workflow/)
+- [Liberty Server Configuration Update](https://apis.io/arazzos/websphere/websphere-liberty-config-update-workflow/)
+- [IBM MQ Send Message and Verify Depth](https://apis.io/arazzos/websphere/websphere-mq-send-and-verify-workflow/)
+- [WebSphere Server Controlled Restart](https://apis.io/arazzos/websphere/websphere-server-restart-workflow/)
+- [WebSphere Automation Vulnerability Remediation](https://apis.io/arazzos/websphere/websphere-vulnerability-remediation-workflow/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Websphere Agentic Access](https://apis.io/agentic-access/websphere/websphere-agentic-access/)
+
+#### JSON Schema (127)
+
+The data models the API reads and writes.
+
+- [WebSphere Application](https://apis.io/schemas/websphere/application/)
+- [WebSphere Cluster](https://apis.io/schemas/websphere/cluster/)
+- [IBM MQ Message Queue](https://apis.io/schemas/websphere/message-queue/)
+- [BatchJobExecution](https://apis.io/schemas/websphere/open-libertys-batch-job-execution/)
+- [BatchJobInstance](https://apis.io/schemas/websphere/open-libertys-batch-job-instance/)
+- [Error](https://apis.io/schemas/websphere/open-libertys-error/)
+- [HealthCheckResponse](https://apis.io/schemas/websphere/open-libertys-health-check-response/)
+- [MetricsResponse](https://apis.io/schemas/websphere/open-libertys-metrics-response/)
+- [ServerConfig](https://apis.io/schemas/websphere/open-libertys-server-config/)
+- [WebSphere Server](https://apis.io/schemas/websphere/server/)
+- [Application](https://apis.io/schemas/websphere/websphere-admin-rest-application/)
+- [ApplicationStatus](https://apis.io/schemas/websphere/websphere-admin-rest-application-status/)
+- [Cluster](https://apis.io/schemas/websphere/websphere-admin-rest-cluster/)
+- [ClusterStatus](https://apis.io/schemas/websphere/websphere-admin-rest-cluster-status/)
+- [ConfigResource](https://apis.io/schemas/websphere/websphere-admin-rest-config-resource/)
+- [DataSource](https://apis.io/schemas/websphere/websphere-admin-rest-data-source/)
+- [Error](https://apis.io/schemas/websphere/websphere-admin-rest-error/)
+- [HealthStatus](https://apis.io/schemas/websphere/websphere-admin-rest-health-status/)
+- [Node](https://apis.io/schemas/websphere/websphere-admin-rest-node/)
+- [PerformanceData](https://apis.io/schemas/websphere/websphere-admin-rest-performance-data/)
+- [ResourceType](https://apis.io/schemas/websphere/websphere-admin-rest-resource-type/)
+- [SecurityRole](https://apis.io/schemas/websphere/websphere-admin-rest-security-role/)
+- [Server](https://apis.io/schemas/websphere/websphere-admin-rest-server/)
+- [ServerStatus](https://apis.io/schemas/websphere/websphere-admin-rest-server-status/)
+- [User](https://apis.io/schemas/websphere/websphere-admin-rest-user/)
+- …and 102 more published on APIs.io
+
+#### JSON Structure (67)
+
+Data models expressed in JSON Structure.
+
+- [Open Libertys Batch Job Execution Structure](https://apis.io/json-structure/websphere/open-libertys-batch-job-execution-structure/)
+- [Open Libertys Batch Job Instance Structure](https://apis.io/json-structure/websphere/open-libertys-batch-job-instance-structure/)
+- [Open Libertys Error Structure](https://apis.io/json-structure/websphere/open-libertys-error-structure/)
+- [Open Libertys Health Check Response Structure](https://apis.io/json-structure/websphere/open-libertys-health-check-response-structure/)
+- [Open Libertys Metrics Response Structure](https://apis.io/json-structure/websphere/open-libertys-metrics-response-structure/)
+- [Open Libertys Server Config Structure](https://apis.io/json-structure/websphere/open-libertys-server-config-structure/)
+- [Websphere Admin Rest Application Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-application-status-structure/)
+- [Websphere Admin Rest Application Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-application-structure/)
+- [Websphere Admin Rest Cluster Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-cluster-status-structure/)
+- [Websphere Admin Rest Cluster Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-cluster-structure/)
+- [Websphere Admin Rest Config Resource Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-config-resource-structure/)
+- [Websphere Admin Rest Data Source Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-data-source-structure/)
+- [Websphere Admin Rest Error Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-error-structure/)
+- [Websphere Admin Rest Health Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-health-status-structure/)
+- [Websphere Admin Rest Node Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-node-structure/)
+- [Websphere Admin Rest Performance Data Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-performance-data-structure/)
+- [Websphere Admin Rest Resource Type Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-resource-type-structure/)
+- [Websphere Admin Rest Security Role Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-security-role-structure/)
+- [Websphere Admin Rest Server Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-server-status-structure/)
+- [Websphere Admin Rest Server Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-server-structure/)
+- [Websphere Admin Rest User Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-user-structure/)
+- [Websphere Automation Rest Compliance Report Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-compliance-report-structure/)
+- [Websphere Automation Rest Error Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-error-structure/)
+- [Websphere Automation Rest Fix Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-fix-structure/)
+- [Websphere Automation Rest Managed Server Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-managed-server-structure/)
+- …and 42 more published on APIs.io
+
+#### JSON-LD (8)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [context Context](https://apis.io/jsonld/websphere/context/)
+- [Open Libertys Context](https://apis.io/jsonld/websphere/open-libertys-context/)
+- [Websphere Admin Rest Context](https://apis.io/jsonld/websphere/websphere-admin-rest-context/)
+- [Websphere Automation Rest Context](https://apis.io/jsonld/websphere/websphere-automation-rest-context/)
+- [Websphere Liberty Admin Rest Context](https://apis.io/jsonld/websphere/websphere-liberty-admin-rest-context/)
+- [Websphere Liberty Collective Controller Rest Context](https://apis.io/jsonld/websphere/websphere-liberty-collective-controller-rest-context/)
+- [Websphere Liberty Rest Connector Context](https://apis.io/jsonld/websphere/websphere-liberty-rest-connector-context/)
+- [Websphere Mq Rest Context](https://apis.io/jsonld/websphere/websphere-mq-rest-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [IBM WebSphere Domain Vocabulary](https://apis.io/vocabularies/websphere/websphere-vocabulary/)
+
+#### Examples (189)
+
+Example requests and responses.
+
+- [Open Libertys Batch Job Execution Example](https://apis.io/examples/websphere/open-libertys-batch-job-execution-example/)
+- [Open Libertys Batch Job Instance Example](https://apis.io/examples/websphere/open-libertys-batch-job-instance-example/)
+- [Open Libertys Error Example](https://apis.io/examples/websphere/open-libertys-error-example/)
+- [Open Libertys Health Check Response Example](https://apis.io/examples/websphere/open-libertys-health-check-response-example/)
+- [Open Libertys Metrics Response Example](https://apis.io/examples/websphere/open-libertys-metrics-response-example/)
+- [Open Libertys Server Config Example](https://apis.io/examples/websphere/open-libertys-server-config-example/)
+- [Websphere Addclustermember Example](https://apis.io/examples/websphere/websphere-addclustermember-example/)
+- [Websphere Admin Rest Application Example](https://apis.io/examples/websphere/websphere-admin-rest-application-example/)
+- [Websphere Admin Rest Application Status Example](https://apis.io/examples/websphere/websphere-admin-rest-application-status-example/)
+- [Websphere Admin Rest Cluster Example](https://apis.io/examples/websphere/websphere-admin-rest-cluster-example/)
+- [Websphere Admin Rest Cluster Status Example](https://apis.io/examples/websphere/websphere-admin-rest-cluster-status-example/)
+- [Websphere Admin Rest Config Resource Example](https://apis.io/examples/websphere/websphere-admin-rest-config-resource-example/)
+- [Websphere Admin Rest Data Source Example](https://apis.io/examples/websphere/websphere-admin-rest-data-source-example/)
+- [Websphere Admin Rest Error Example](https://apis.io/examples/websphere/websphere-admin-rest-error-example/)
+- [Websphere Admin Rest Health Status Example](https://apis.io/examples/websphere/websphere-admin-rest-health-status-example/)
+- [Websphere Admin Rest Node Example](https://apis.io/examples/websphere/websphere-admin-rest-node-example/)
+- [Websphere Admin Rest Performance Data Example](https://apis.io/examples/websphere/websphere-admin-rest-performance-data-example/)
+- [Websphere Admin Rest Resource Type Example](https://apis.io/examples/websphere/websphere-admin-rest-resource-type-example/)
+- [Websphere Admin Rest Security Role Example](https://apis.io/examples/websphere/websphere-admin-rest-security-role-example/)
+- [Websphere Admin Rest Server Example](https://apis.io/examples/websphere/websphere-admin-rest-server-example/)
+- [Websphere Admin Rest Server Status Example](https://apis.io/examples/websphere/websphere-admin-rest-server-status-example/)
+- [Websphere Admin Rest User Example](https://apis.io/examples/websphere/websphere-admin-rest-user-example/)
+- [Websphere Applyfix Example](https://apis.io/examples/websphere/websphere-applyfix-example/)
+- [Websphere Automation Rest Compliance Report Example](https://apis.io/examples/websphere/websphere-automation-rest-compliance-report-example/)
+- [Websphere Automation Rest Error Example](https://apis.io/examples/websphere/websphere-automation-rest-error-example/)
+- …and 164 more published on APIs.io
+
+#### Collections (48)
+
+Postman and Open Collection request collections.
+
+- [Open Liberty APIs](https://apis.io/collections/websphere/open-open-liberty-apis/)
+- [WebSphere Application Server Admin REST API](https://apis.io/collections/websphere/open-websphere-admin-rest-api/)
+- [Open Liberty APIs Applications API](https://apis.io/collections/websphere/open-websphere-applications-api/)
+- [Open Liberty APIs Applications Authentication API](https://apis.io/collections/websphere/open-websphere-authentication-api/)
+- [WebSphere Automation REST API](https://apis.io/collections/websphere/open-websphere-automation-rest-api/)
+- [Open Liberty APIs Applications Batch API](https://apis.io/collections/websphere/open-websphere-batch-api/)
+- [Open Liberty APIs Applications Channels API](https://apis.io/collections/websphere/open-websphere-channels-api/)
+- [Open Liberty APIs Applications Clusters API](https://apis.io/collections/websphere/open-websphere-clusters-api/)
+- [Open Liberty APIs Applications Compliance API](https://apis.io/collections/websphere/open-websphere-compliance-api/)
+- [Open Liberty APIs Applications Config API](https://apis.io/collections/websphere/open-websphere-config-api/)
+- [Open Liberty APIs Applications Configuration API](https://apis.io/collections/websphere/open-websphere-configuration-api/)
+- [Open Liberty APIs Applications Controller API](https://apis.io/collections/websphere/open-websphere-controller-api/)
+- [Open Liberty APIs Applications Features API](https://apis.io/collections/websphere/open-websphere-features-api/)
+- [Open Liberty APIs Applications File Transfer API](https://apis.io/collections/websphere/open-websphere-file-transfer-api/)
+- [Open Liberty APIs Applications Fixes API](https://apis.io/collections/websphere/open-websphere-fixes-api/)
+- [Open Liberty APIs Applications Health API](https://apis.io/collections/websphere/open-websphere-health-api/)
+- [Open Liberty APIs Applications Hosts API](https://apis.io/collections/websphere/open-websphere-hosts-api/)
+- [WebSphere Liberty Admin REST API](https://apis.io/collections/websphere/open-websphere-liberty-admin-rest-api/)
+- [WebSphere Liberty Collective Controller REST API](https://apis.io/collections/websphere/open-websphere-liberty-collective-controller-rest-api/)
+- [WebSphere Liberty REST Connector API](https://apis.io/collections/websphere/open-websphere-liberty-rest-connector-api/)
+- [Open Liberty APIs Applications Logging API](https://apis.io/collections/websphere/open-websphere-logging-api/)
+- [Open Liberty APIs Applications MBeans API](https://apis.io/collections/websphere/open-websphere-mbeans-api/)
+- [Open Liberty APIs Applications Members API](https://apis.io/collections/websphere/open-websphere-members-api/)
+- [Open Liberty APIs Applications Messages API](https://apis.io/collections/websphere/open-websphere-messages-api/)
+- [Open Liberty APIs Applications Metrics API](https://apis.io/collections/websphere/open-websphere-metrics-api/)
+- …and 23 more published on APIs.io
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [IBM WebSphere — jsonschema rules](https://apis.io/rules/websphere/websphere-jsonschema-spectral-rules/)
+- [IBM WebSphere API Rules](https://apis.io/rules/websphere/websphere-spectral-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Websphere Authentication](https://apis.io/security/websphere/websphere-authentication/)
+- [Websphere Domain Security](https://apis.io/security/websphere/websphere-domain-security/)
+- [Websphere Vulnerability Disclosure](https://apis.io/security/websphere/websphere-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Websphere Plans Pricing](https://apis.io/plans/websphere/websphere-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Websphere Rate Limits](https://apis.io/rate-limits/websphere/websphere-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Websphere Finops](https://apis.io/finops/websphere/websphere-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.ibm.com/)
 - [Documentation](https://www.ibm.com/docs/en/was)
-- [Getting Started](https://www.ibm.com/support/pages/websphere-liberty-developers)
-- [Changelog](https://www.ibm.com/support/pages/recommended-updates-websphere-application-server)
+- [Getting started](https://www.ibm.com/support/pages/websphere-liberty-developers)
 - [Pricing](https://www.ibm.com/products/websphere-hybrid-edition/pricing)
-- [Terms of Service](https://www.ibm.com/legal/terms)
-- [Privacy Policy](https://www.ibm.com/us-en/privacy)
-- [Status Page](https://cloud.ibm.com/status)
+- [Support](https://www.ibm.com/mysupport)
+- [Changelog](https://www.ibm.com/support/pages/recommended-updates-websphere-application-server)
 - [Blog](https://openliberty.io/blog/)
-- [Stack Overflow](https://stackoverflow.com/questions/tagged/websphere)
-- [Sign Up](https://cloud.ibm.com/registration)
-- [Console](https://www.ibm.com/products/liberty)
-- [GitHub Organization](https://github.com/WASdev)
-- [SDK](https://github.com/WASdev/sample.batch.bonuspayout)
-- [Features](https://www.ibm.com/products/websphere-application-server)
-- [Use Cases](https://www.ibm.com/products/websphere-application-server)
-- [Integrations](https://www.ibm.com/docs/en/was)
+- [Terms of service](https://www.ibm.com/legal/terms)
+- [Privacy policy](https://www.ibm.com/us-en/privacy)
+- [GitHub](https://github.com/WASdev)
+- [Status](https://cloud.ibm.com/status)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 58.4** — strong · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 53.6 |
+| Contract quality | 62.4 |
+| Contract governance | 13.6 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 72.6 |
+| Access clarity | 65.8 |
+
+**Agent readiness 28.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/websphere/](https://apis.io/providers/websphere/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for IBM WebSphere: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/websphere/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
