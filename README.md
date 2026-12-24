@@ -75,28 +75,21 @@ Everything profiled for IBM WebSphere is published on APIs.io rather than in thi
 ### APIs (35)
 
 - [WebSphere Application Server JMX API](https://apis.io/apis/websphere/websphere-jmx-api/) — Java Management Extensions (JMX) API for programmatic management and monitoring of WebSphere Application Server. Provides MBean access for server…
-- [IBM WebSphere Applications API](https://apis.io/apis/websphere/websphere-applications-api/) — Application deployment and lifecycle management
 - [IBM WebSphere Authentication API](https://apis.io/apis/websphere/websphere-authentication-api/) — Authentication and authorization
 - [IBM WebSphere Batch API](https://apis.io/apis/websphere/websphere-batch-api/) — Jakarta Batch job management
 - [IBM WebSphere Channels API](https://apis.io/apis/websphere/websphere-channels-api/) — Channel administration
-- [IBM WebSphere Clusters API](https://apis.io/apis/websphere/websphere-clusters-api/) — Cluster management operations
 - [IBM WebSphere Compliance API](https://apis.io/apis/websphere/websphere-compliance-api/) — Compliance and configuration drift detection
 - [IBM WebSphere Config API](https://apis.io/apis/websphere/websphere-config-api/) — Server configuration API
-- [IBM WebSphere Configuration API](https://apis.io/apis/websphere/websphere-configuration-api/) — Server configuration management
 - [IBM WebSphere Controller API](https://apis.io/apis/websphere/websphere-controller-api/) — Collective controller operations
 - [IBM WebSphere Features API](https://apis.io/apis/websphere/websphere-features-api/) — Liberty feature management
-- [IBM WebSphere File Transfer API](https://apis.io/apis/websphere/websphere-file-transfer-api/) — File upload and download operations
 - [IBM WebSphere Fixes API](https://apis.io/apis/websphere/websphere-fixes-api/) — Fix management and automated patching
-- [IBM WebSphere Health API](https://apis.io/apis/websphere/websphere-health-api/) — MicroProfile Health Check API
 - [IBM WebSphere Hosts API](https://apis.io/apis/websphere/websphere-hosts-api/) — Host management
 - [IBM WebSphere Logging API](https://apis.io/apis/websphere/websphere-logging-api/) — Log access and configuration
 - [IBM WebSphere MBeans API](https://apis.io/apis/websphere/websphere-mbeans-api/) — JMX MBean operations and attribute access
 - [IBM WebSphere Members API](https://apis.io/apis/websphere/websphere-members-api/) — Collective member management
 - [IBM WebSphere Messages API](https://apis.io/apis/websphere/websphere-messages-api/) — Message operations - send and receive
 - [IBM WebSphere Metrics API](https://apis.io/apis/websphere/websphere-metrics-api/) — MicroProfile Metrics API
-- [IBM WebSphere Monitoring API](https://apis.io/apis/websphere/websphere-monitoring-api/) — Performance monitoring and health checks
 - [IBM WebSphere Nodes API](https://apis.io/apis/websphere/websphere-nodes-api/) — Node management operations
-- [IBM WebSphere Notifications API](https://apis.io/apis/websphere/websphere-notifications-api/) — Alert and notification management
 - [IBM WebSphere Queue Manager API](https://apis.io/apis/websphere/websphere-queue-manager-api/) — Queue manager administration
 - [IBM WebSphere Queues API](https://apis.io/apis/websphere/websphere-queues-api/) — Queue administration and management
 - [IBM WebSphere Repositories API](https://apis.io/apis/websphere/websphere-repositories-api/) — Shared configuration repository management
@@ -104,11 +97,18 @@ Everything profiled for IBM WebSphere is published on APIs.io rather than in thi
 - [IBM WebSphere Scaling API](https://apis.io/apis/websphere/websphere-scaling-api/) — Scaling policy and auto-scaling management
 - [IBM WebSphere Security API](https://apis.io/apis/websphere/websphere-security-api/) — Security configuration and management
 - [IBM WebSphere Server API](https://apis.io/apis/websphere/websphere-server-api/) — Server runtime management
-- [IBM WebSphere Servers API](https://apis.io/apis/websphere/websphere-servers-api/) — Server configuration and management
 - [IBM WebSphere Subscriptions API](https://apis.io/apis/websphere/websphere-subscriptions-api/) — Subscription management
 - [IBM WebSphere Topics API](https://apis.io/apis/websphere/websphere-topics-api/) — Topic administration for publish/subscribe
 - [IBM WebSphere Vulnerabilities API](https://apis.io/apis/websphere/websphere-vulnerabilities-api/) — Security vulnerability tracking and remediation
+- [IBM WebSphere Applications API](https://apis.io/apis/websphere/websphere-applications-api/) — Application deployment and lifecycle management
+- [IBM WebSphere Clusters API](https://apis.io/apis/websphere/websphere-clusters-api/) — Cluster management operations
+- [IBM WebSphere Configuration API](https://apis.io/apis/websphere/websphere-configuration-api/) — Server configuration management
+- [IBM WebSphere File Transfer API](https://apis.io/apis/websphere/websphere-file-transfer-api/) — File upload and download operations
+- [IBM WebSphere Health API](https://apis.io/apis/websphere/websphere-health-api/) — MicroProfile Health Check API
+- [IBM WebSphere Monitoring API](https://apis.io/apis/websphere/websphere-monitoring-api/) — Performance monitoring and health checks
+- [IBM WebSphere Notifications API](https://apis.io/apis/websphere/websphere-notifications-api/) — Alert and notification management
 - [IBM WebSphere Open API](https://apis.io/apis/websphere/websphere-open-api-api/) — MicroProfile OpenAPI documentation endpoints
+- [IBM WebSphere Servers API](https://apis.io/apis/websphere/websphere-servers-api/) — Server configuration and management
 
 ### Published properties
 
@@ -132,7 +132,7 @@ Multi-step workflows that chain operations into a business task.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Websphere Agentic Access](https://apis.io/agentic-access/websphere/websphere-agentic-access/)
+- [IBM WebSphere Agentic Access](https://apis.io/agentic-access/websphere/websphere-agentic-access/)
 
 #### JSON Schema (127)
 
@@ -175,28 +175,28 @@ Data models expressed in JSON Structure.
 - [Open Libertys Health Check Response Structure](https://apis.io/json-structure/websphere/open-libertys-health-check-response-structure/)
 - [Open Libertys Metrics Response Structure](https://apis.io/json-structure/websphere/open-libertys-metrics-response-structure/)
 - [Open Libertys Server Config Structure](https://apis.io/json-structure/websphere/open-libertys-server-config-structure/)
-- [Websphere Admin Rest Application Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-application-status-structure/)
-- [Websphere Admin Rest Application Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-application-structure/)
-- [Websphere Admin Rest Cluster Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-cluster-status-structure/)
-- [Websphere Admin Rest Cluster Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-cluster-structure/)
-- [Websphere Admin Rest Config Resource Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-config-resource-structure/)
-- [Websphere Admin Rest Data Source Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-data-source-structure/)
-- [Websphere Admin Rest Error Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-error-structure/)
-- [Websphere Admin Rest Health Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-health-status-structure/)
-- [Websphere Admin Rest Node Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-node-structure/)
-- [Websphere Admin Rest Performance Data Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-performance-data-structure/)
-- [Websphere Admin Rest Resource Type Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-resource-type-structure/)
-- [Websphere Admin Rest Security Role Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-security-role-structure/)
-- [Websphere Admin Rest Server Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-server-status-structure/)
-- [Websphere Admin Rest Server Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-server-structure/)
-- [Websphere Admin Rest User Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-user-structure/)
-- [Websphere Automation Rest Compliance Report Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-compliance-report-structure/)
-- [Websphere Automation Rest Error Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-error-structure/)
-- [Websphere Automation Rest Fix Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-fix-structure/)
-- [Websphere Automation Rest Managed Server Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-managed-server-structure/)
+- [IBM WebSphere Admin Rest Application Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-application-status-structure/)
+- [IBM WebSphere Admin Rest Application Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-application-structure/)
+- [IBM WebSphere Admin Rest Cluster Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-cluster-status-structure/)
+- [IBM WebSphere Admin Rest Cluster Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-cluster-structure/)
+- [IBM WebSphere Admin Rest Config Resource Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-config-resource-structure/)
+- [IBM WebSphere Admin Rest Data Source Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-data-source-structure/)
+- [IBM WebSphere Admin Rest Error Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-error-structure/)
+- [IBM WebSphere Admin Rest Health Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-health-status-structure/)
+- [IBM WebSphere Admin Rest Node Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-node-structure/)
+- [IBM WebSphere Admin Rest Performance Data Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-performance-data-structure/)
+- [IBM WebSphere Admin Rest Resource Type Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-resource-type-structure/)
+- [IBM WebSphere Admin Rest Security Role Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-security-role-structure/)
+- [IBM WebSphere Admin Rest Server Status Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-server-status-structure/)
+- [IBM WebSphere Admin Rest Server Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-server-structure/)
+- [IBM WebSphere Admin Rest User Structure](https://apis.io/json-structure/websphere/websphere-admin-rest-user-structure/)
+- [IBM WebSphere Automation Rest Compliance Report Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-compliance-report-structure/)
+- [IBM WebSphere Automation Rest Error Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-error-structure/)
+- [IBM WebSphere Automation Rest Fix Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-fix-structure/)
+- [IBM WebSphere Automation Rest Managed Server Structure](https://apis.io/json-structure/websphere/websphere-automation-rest-managed-server-structure/)
 - …and 42 more published on APIs.io
 
-#### JSON-LD (8)
+#### JSON-LD (9)
 
 Linked-data contexts for the provider's vocabulary.
 
@@ -204,6 +204,7 @@ Linked-data contexts for the provider's vocabulary.
 - [Open Libertys Context](https://apis.io/jsonld/websphere/open-libertys-context/)
 - [Websphere Admin Rest Context](https://apis.io/jsonld/websphere/websphere-admin-rest-context/)
 - [Websphere Automation Rest Context](https://apis.io/jsonld/websphere/websphere-automation-rest-context/)
+- [Websphere Context](https://apis.io/jsonld/websphere/websphere-context/)
 - [Websphere Liberty Admin Rest Context](https://apis.io/jsonld/websphere/websphere-liberty-admin-rest-context/)
 - [Websphere Liberty Collective Controller Rest Context](https://apis.io/jsonld/websphere/websphere-liberty-collective-controller-rest-context/)
 - [Websphere Liberty Rest Connector Context](https://apis.io/jsonld/websphere/websphere-liberty-rest-connector-context/)
@@ -225,25 +226,25 @@ Example requests and responses.
 - [Open Libertys Health Check Response Example](https://apis.io/examples/websphere/open-libertys-health-check-response-example/)
 - [Open Libertys Metrics Response Example](https://apis.io/examples/websphere/open-libertys-metrics-response-example/)
 - [Open Libertys Server Config Example](https://apis.io/examples/websphere/open-libertys-server-config-example/)
-- [Websphere Addclustermember Example](https://apis.io/examples/websphere/websphere-addclustermember-example/)
-- [Websphere Admin Rest Application Example](https://apis.io/examples/websphere/websphere-admin-rest-application-example/)
-- [Websphere Admin Rest Application Status Example](https://apis.io/examples/websphere/websphere-admin-rest-application-status-example/)
-- [Websphere Admin Rest Cluster Example](https://apis.io/examples/websphere/websphere-admin-rest-cluster-example/)
-- [Websphere Admin Rest Cluster Status Example](https://apis.io/examples/websphere/websphere-admin-rest-cluster-status-example/)
-- [Websphere Admin Rest Config Resource Example](https://apis.io/examples/websphere/websphere-admin-rest-config-resource-example/)
-- [Websphere Admin Rest Data Source Example](https://apis.io/examples/websphere/websphere-admin-rest-data-source-example/)
-- [Websphere Admin Rest Error Example](https://apis.io/examples/websphere/websphere-admin-rest-error-example/)
-- [Websphere Admin Rest Health Status Example](https://apis.io/examples/websphere/websphere-admin-rest-health-status-example/)
-- [Websphere Admin Rest Node Example](https://apis.io/examples/websphere/websphere-admin-rest-node-example/)
-- [Websphere Admin Rest Performance Data Example](https://apis.io/examples/websphere/websphere-admin-rest-performance-data-example/)
-- [Websphere Admin Rest Resource Type Example](https://apis.io/examples/websphere/websphere-admin-rest-resource-type-example/)
-- [Websphere Admin Rest Security Role Example](https://apis.io/examples/websphere/websphere-admin-rest-security-role-example/)
-- [Websphere Admin Rest Server Example](https://apis.io/examples/websphere/websphere-admin-rest-server-example/)
-- [Websphere Admin Rest Server Status Example](https://apis.io/examples/websphere/websphere-admin-rest-server-status-example/)
-- [Websphere Admin Rest User Example](https://apis.io/examples/websphere/websphere-admin-rest-user-example/)
-- [Websphere Applyfix Example](https://apis.io/examples/websphere/websphere-applyfix-example/)
-- [Websphere Automation Rest Compliance Report Example](https://apis.io/examples/websphere/websphere-automation-rest-compliance-report-example/)
-- [Websphere Automation Rest Error Example](https://apis.io/examples/websphere/websphere-automation-rest-error-example/)
+- [IBM WebSphere Addclustermember Example](https://apis.io/examples/websphere/websphere-addclustermember-example/)
+- [IBM WebSphere Admin Rest Application Example](https://apis.io/examples/websphere/websphere-admin-rest-application-example/)
+- [IBM WebSphere Admin Rest Application Status Example](https://apis.io/examples/websphere/websphere-admin-rest-application-status-example/)
+- [IBM WebSphere Admin Rest Cluster Example](https://apis.io/examples/websphere/websphere-admin-rest-cluster-example/)
+- [IBM WebSphere Admin Rest Cluster Status Example](https://apis.io/examples/websphere/websphere-admin-rest-cluster-status-example/)
+- [IBM WebSphere Admin Rest Config Resource Example](https://apis.io/examples/websphere/websphere-admin-rest-config-resource-example/)
+- [IBM WebSphere Admin Rest Data Source Example](https://apis.io/examples/websphere/websphere-admin-rest-data-source-example/)
+- [IBM WebSphere Admin Rest Error Example](https://apis.io/examples/websphere/websphere-admin-rest-error-example/)
+- [IBM WebSphere Admin Rest Health Status Example](https://apis.io/examples/websphere/websphere-admin-rest-health-status-example/)
+- [IBM WebSphere Admin Rest Node Example](https://apis.io/examples/websphere/websphere-admin-rest-node-example/)
+- [IBM WebSphere Admin Rest Performance Data Example](https://apis.io/examples/websphere/websphere-admin-rest-performance-data-example/)
+- [IBM WebSphere Admin Rest Resource Type Example](https://apis.io/examples/websphere/websphere-admin-rest-resource-type-example/)
+- [IBM WebSphere Admin Rest Security Role Example](https://apis.io/examples/websphere/websphere-admin-rest-security-role-example/)
+- [IBM WebSphere Admin Rest Server Example](https://apis.io/examples/websphere/websphere-admin-rest-server-example/)
+- [IBM WebSphere Admin Rest Server Status Example](https://apis.io/examples/websphere/websphere-admin-rest-server-status-example/)
+- [IBM WebSphere Admin Rest User Example](https://apis.io/examples/websphere/websphere-admin-rest-user-example/)
+- [IBM WebSphere Applyfix Example](https://apis.io/examples/websphere/websphere-applyfix-example/)
+- [IBM WebSphere Automation Rest Compliance Report Example](https://apis.io/examples/websphere/websphere-automation-rest-compliance-report-example/)
+- [IBM WebSphere Automation Rest Error Example](https://apis.io/examples/websphere/websphere-automation-rest-error-example/)
 - …and 164 more published on APIs.io
 
 #### Collections (48)
@@ -277,47 +278,80 @@ Postman and Open Collection request collections.
 - [Open Liberty APIs Applications Metrics API](https://apis.io/collections/websphere/open-websphere-metrics-api/)
 - …and 23 more published on APIs.io
 
-#### Governance rules (2)
+#### Overlays (34)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [IBM WebSphere Applications Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-applications-api-phrasing-overlay/)
+- [IBM WebSphere Authentication Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-authentication-api-phrasing-overlay/)
+- [IBM WebSphere Batch Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-batch-api-phrasing-overlay/)
+- [IBM WebSphere Channels Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-channels-api-phrasing-overlay/)
+- [IBM WebSphere Clusters Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-clusters-api-phrasing-overlay/)
+- [IBM WebSphere Compliance Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-compliance-api-phrasing-overlay/)
+- [IBM WebSphere Config Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-config-api-phrasing-overlay/)
+- [IBM WebSphere Configuration Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-configuration-api-phrasing-overlay/)
+- [IBM WebSphere Controller Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-controller-api-phrasing-overlay/)
+- [IBM WebSphere Features Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-features-api-phrasing-overlay/)
+- [IBM WebSphere File Transfer Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-file-transfer-api-phrasing-overlay/)
+- [IBM WebSphere Fixes Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-fixes-api-phrasing-overlay/)
+- [IBM WebSphere Health Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-health-api-phrasing-overlay/)
+- [IBM WebSphere Hosts Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-hosts-api-phrasing-overlay/)
+- [IBM WebSphere Logging Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-logging-api-phrasing-overlay/)
+- [IBM WebSphere Mbeans Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-mbeans-api-phrasing-overlay/)
+- [IBM WebSphere Members Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-members-api-phrasing-overlay/)
+- [IBM WebSphere Messages Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-messages-api-phrasing-overlay/)
+- [IBM WebSphere Metrics Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-metrics-api-phrasing-overlay/)
+- [IBM WebSphere Monitoring Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-monitoring-api-phrasing-overlay/)
+- [IBM WebSphere Nodes Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-nodes-api-phrasing-overlay/)
+- [IBM WebSphere Notifications Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-notifications-api-phrasing-overlay/)
+- [IBM WebSphere Open Api Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-open-api-api-phrasing-overlay/)
+- [IBM WebSphere Queue Manager Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-queue-manager-api-phrasing-overlay/)
+- [IBM WebSphere Queues Api Phrasing Overlay](https://apis.io/overlays/websphere/websphere-queues-api-phrasing-overlay/)
+- …and 9 more published on APIs.io
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [IBM WebSphere — jsonschema rules](https://apis.io/rules/websphere/websphere-jsonschema-spectral-rules/)
+- [IBM WebSphere API Rules](https://apis.io/rules/websphere/websphere-rules/)
 - [IBM WebSphere API Rules](https://apis.io/rules/websphere/websphere-spectral-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Websphere Authentication](https://apis.io/security/websphere/websphere-authentication/)
-- [Websphere Domain Security](https://apis.io/security/websphere/websphere-domain-security/)
-- [Websphere Vulnerability Disclosure](https://apis.io/security/websphere/websphere-vulnerability-disclosure/)
+- [IBM WebSphere Authentication](https://apis.io/security/websphere/websphere-authentication/)
+- [IBM WebSphere Domain Security](https://apis.io/security/websphere/websphere-domain-security/)
+- [IBM WebSphere Vulnerability Disclosure](https://apis.io/security/websphere/websphere-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Websphere Plans Pricing](https://apis.io/plans/websphere/websphere-plans-pricing/)
+- [IBM WebSphere Plans Pricing](https://apis.io/plans/websphere/websphere-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Websphere Rate Limits](https://apis.io/rate-limits/websphere/websphere-rate-limits/)
+- [IBM WebSphere Rate Limits](https://apis.io/rate-limits/websphere/websphere-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Websphere Finops](https://apis.io/finops/websphere/websphere-finops/)
+- [IBM WebSphere Finops](https://apis.io/finops/websphere/websphere-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.ibm.com/)
+- [Website](https://www.ibm.com/products/websphere-application-server)
 - [Documentation](https://www.ibm.com/docs/en/was)
 - [Getting started](https://www.ibm.com/support/pages/websphere-liberty-developers)
 - [Pricing](https://www.ibm.com/products/websphere-hybrid-edition/pricing)
+- [Sign up](https://www.ibm.com/account/reg/us-en/signup?formid=urx-52753&cm_sp=ibmdev-_-developer-_-trial)
 - [Support](https://www.ibm.com/mysupport)
 - [Changelog](https://www.ibm.com/support/pages/recommended-updates-websphere-application-server)
 - [Blog](https://openliberty.io/blog/)
@@ -328,18 +362,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.4** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.7** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 53.6 |
-| Contract quality | 62.4 |
+| Contract quality | 70.0 |
 | Contract governance | 13.6 |
-| Operational transparency | 50.0 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 72.6 |
-| Access clarity | 65.8 |
+| Access clarity | 74.5 |
 
-**Agent readiness 28.1** — agent-aware
+**Agent readiness 27.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -364,6 +398,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
